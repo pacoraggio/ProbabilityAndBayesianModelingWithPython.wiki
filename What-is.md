@@ -1,5 +1,3 @@
-# What is the product
-
 ## Introduction
 
 This page describe the product and how it can enhance its user daily commitment
