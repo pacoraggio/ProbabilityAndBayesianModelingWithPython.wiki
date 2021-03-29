@@ -1,0 +1,16 @@
+# Introduction
+
+This is a short introduction about using wiki GitHub
+
+## Scope
+
+The Scope of the Wiki is to create a *collaborative*, **structured**, ***shareable*** repository containing information about a `product`.
+
+The advantages of having a Wiki:
+1. Create content that is always updated and verified (hopefully) without loosing time with old documentation
+2. Improving the learning curve of the `product` current and new users
+3. Updated source of latest news, features, general documentation 
+
+## Sections
+
+The 
