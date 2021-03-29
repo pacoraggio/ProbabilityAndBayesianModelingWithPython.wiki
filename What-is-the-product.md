@@ -10,8 +10,11 @@ Markdown style for tables is:
 |----|-----|-----|-----|
 | this | is | the | way |
 | this | is | the | way |
+| this | is | the | way |
+| this | is | the | way |
+| this | is | the | way |
 | Markdown | manages | the | tables |
-|a | reference | to a | [resource](https://prescienthg.sharepoint.com/:p:/r/sites/DSS/_layouts/15/Doc.aspx?sourcedoc=%7B16E2AA60-9BB3-40D5-9478-27B3E188BDAC%7D&file=How%20to%20access%20Central%20Repository%20Data%20in%20IRx.pptx&action=edit&mobileredirect=true) |
+| a | reference | to a | [resource](https://prescienthg.sharepoint.com/:p:/r/sites/DSS/_layouts/15/Doc.aspx?sourcedoc=%7B16E2AA60-9BB3-40D5-9478-27B3E188BDAC%7D&file=How%20to%20access%20Central%20Repository%20Data%20in%20IRx.pptx&action=edit&mobileredirect=true) |
 
 Markdown centre:
 
