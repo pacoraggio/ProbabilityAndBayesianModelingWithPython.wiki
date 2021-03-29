@@ -1,5 +1,3 @@
-# Welcome to the Test wiki!
-
 ## Introduction
 
 This is a test for Wiki functionalities in Github
