@@ -13,7 +13,7 @@ The advantages of having a Wiki:
 
 ### Sections
 
-[test](www.prescienthg.com)
+[test](www.google.com)
 
 
 This Wiki contains information about:
