@@ -10,7 +10,7 @@ Markdown style for tables is:
 |----|-----|-----|-----|
 |this|is|the|way|
 |Markdown|manages|the|tables|
-
+|a | reference | to a | [resource]() |
 
 ## Scope
 
