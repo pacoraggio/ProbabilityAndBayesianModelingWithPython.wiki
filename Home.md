@@ -1,8 +1,25 @@
-Welcome to the ProbabilityAndBayesianModelingWithPython wiki!
+# Welcome to the Test wiki!
 
 ## Introduction
 
 This is a test for Wiki functionalities in Github
+
+### Scope
+
+The Scope of a Wiki is to create a collaborative, structured, shareable repository containing information about an artefact.
+
+The advantages of having a Wiki:
+1. Create content that is always updated and verified (hopefully) without loosing time with old documentation
+2. Improving the learning curve of InflectionRx current and new users
+3. Updated source of latest news, features, general documentation 
+
+### Sections
+
+This Wiki contains information about:
+* [How to create internal links]()
+* [How to create external links](https://prescienthg.com/)
+  * how to create subheadings
+
 
 Issue on tables. Most users write tables in `word` style (or need to import tables in the wiki)
 
