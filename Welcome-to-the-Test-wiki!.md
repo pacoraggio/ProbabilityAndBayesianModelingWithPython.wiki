@@ -15,7 +15,7 @@ The advantages of having a Wiki:
 
 This Wiki contains information about:
 * How to [create external links](www.prescienthg.com)
-* [[How to create internal links|What is]]
+* [[How to create internal links | What is]]
   * how to create subheadings
 
 
