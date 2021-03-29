@@ -15,6 +15,6 @@ The advantages of having a Wiki:
 
 This wiki contains information about:
 1. How to [link an external webpage](https://prescienthg.com/)
-2. How to [[link an internal page | What is the product#Strategy]]
+2. How to [[link an internal page | What is the product]], link an internal [[page subheading | What is the product#Strategy]]
 3. How to create a table
    1. How to create sublist 
